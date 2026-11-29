@@ -1,0 +1,29 @@
+{
+  "idea": "Anime Game World",
+  "templateId": "minimal",
+  "content": {
+    "siteKind": "informational",
+    "title": "Anime Game World",
+    "tagline": "Where anime meets interactive play",
+    "intro": "Anime Game World is a genre of video games that blend Japanese animation aesthetics with gameplay, creating immersive experiences rooted in anime storytelling and art style.",
+    "sections": [
+      {
+        "title": "Core Characteristics",
+        "body": "Bright, stylized visuals, exaggerated expressions, and narrative‑driven plots that mirror anime series."
+      },
+      {
+        "title": "Popular Genres",
+        "body": "Role‑playing games, fighting titles, and visual novels dominate the scene, often featuring character collection."
+      },
+      {
+        "title": "Community Impact",
+        "body": "Fans share fan‑art, cosplay, and stream gameplay, fostering a vibrant cross‑media culture."
+      }
+    ],
+    "closing": {
+      "headline": "Dive into the animated adventure",
+      "body": "Explore titles, join forums, and experience stories that feel like watching anime and playing a game at once."
+    },
+    "footerNote": "Anime meets gaming"
+  }
+}
